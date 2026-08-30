@@ -30,7 +30,7 @@ kubectl config use-context minikube
 gcloud container clusters get-credentials <CLUSTER_NAME> --zone <ZONE> --project <PROJECT_ID>
 kubectl create configmap pm2-nginx-config-map --from-file=nginx.conf=nginx/nginx.conf
 kubectl apply -f k8-prod-deployment.yaml
-kubectl get ingress pm2-nginx-server-ingress
+kubectl get ingress pm2-server-ingress
 ```
 
 
